@@ -1,16 +1,15 @@
 # Báo cáo Day 14 — <Họ và tên> — <MSSV>
 
-> Sao chép file này thành `report/individual/<MSSV>_<HoTen>.md` (không dấu), ví dụ `2A20260000_NguyenVanAn.md`.
 
-- Mã học viên dùng với `--student`: `<ID>`
-- `seed_tag` trong `frames_A.txt`: `<...>`
+- Mã học viên dùng với `--student`: 034
+- `seed_tag` trong `frames_A.txt`: AC-_MUFc
 
 ## 1. Dự đoán trước sweep (bước 5b)
 
 Ghi **trước** khi chạy `scripts/pp_sweep.py`, rồi commit và push ngay (lịch sử commit là bằng chứng thời điểm viết). Không sửa phần này sau khi có kết quả.
 
-- Tham số tôi nghĩ giảm công sửa nhiều nhất: ...
-- Vì sao (nhìn ảnh BEV tập A: box thừa nhiều hay box sót nhiều?): ...
+- Tham số tôi nghĩ giảm công sửa nhiều nhất: tham số giảm công sửa nhiều nhất là score_thr = 0.3
+- Vì sao (nhìn ảnh BEV tập A: box thừa nhiều hay box sót nhiều?): Hiện tại trong file pred_A.json đang để score_thr = 0.1 nên có hiện tượng đánh nhiều box thừa nhiều và bỏ sót cũng nhiều, nên phải tăng điểm score_thr lên để tránh gán nhiễu đối tượng
 
 ## 2. Tập A: sửa tay và tune
 
